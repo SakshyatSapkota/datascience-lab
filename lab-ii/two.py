@@ -1,0 +1,27 @@
+ram nam satey hey 
+-harey ram harey ram ram ram harey harey
+-harey krishna harey krishna krishna krishna harey harey
+
+-om namo bhagavate vasudevaya
+-om namo narayanaya
+-om namo shivaya
+-om namo brahmanya devaya
+-om namo vishnave
+-om namo govindaya
+-om namo gopijana vallabhaya
+-om namo jagannathaya
+-om namo lakshminarayanaya
+-om namo bhagavate rudraya
+-om namo mahadevyai namah
+-om namo dhanvantaraye
+-om namo bhagavate sankarshane
+-om namo bhagavate prahladaya
+-om namo bhagavate vatsalaya
+-om namo bhagavate narasimhatmane
+-om namo bhagavate varahaya
+-om namo bhagavate parashurameshvaraya
+-om namo bhagavate vamanaya 
+-om namo bhagavate kalki avataraaya
+-om namo bhagavate hayagrivaya
+-om namo bhagavate garudadutaya
+-om namo bhagavate amrtanadaya
